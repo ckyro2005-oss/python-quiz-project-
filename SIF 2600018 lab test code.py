@@ -30,6 +30,9 @@ def run_quiz():
             "question": "3. What is the output of len('MLBB')? ",
             "answer": "4",
         },
+        {
+            "question": "4. what is cloud computing ? ",
+        }
     ]
 
     score = 0
